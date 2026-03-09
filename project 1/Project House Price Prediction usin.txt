@@ -1,0 +1,13 @@
+Project: House Price Prediction using Linear Regression
+Objective:
+Predict house price based on house size using a machine learning regression model.
+Tools Used:
+Python, Pandas, Matplotlib, Scikit-learn.
+Method:
+Created dataset of house sizes and prices
+Visualized price distribution using histogram
+Split dataset into training and testing sets
+Trained Linear Regression model
+Evaluated model using Mean Squared Error
+Result:
+The trained model can predict house prices based on the input house size.

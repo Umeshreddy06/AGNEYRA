@@ -1,0 +1,20 @@
+Project Title: Customer Churn Prediction System
+Objective:
+The objective of this project is to build a machine learning model that predicts whether a customer will leave a service (churn) based on customer information.
+Dataset:
+A dataset containing customer features such as age, monthly charges, and tenure was used. The target variable indicates whether the customer churned or not.
+Methodology:
+Loaded dataset using the Pandas library.
+Selected input features (Age, MonthlyCharges, Tenure) and target variable (Churn).
+Normalized the data using scikit-learn preprocessing tools.
+Split the dataset into training and testing sets.
+Trained two models:
+Decision Tree Classifier
+Random Forest Classifier
+Evaluated model performance using accuracy score and confusion matrix.
+Applied cross-validation to check model reliability.
+Saved the trained model for future predictions.
+Result:
+The Random Forest model successfully predicted whether a customer would churn or stay. The trained model can be reused for future predictions.
+Tools Used:
+Python, Pandas, Matplotlib, Seaborn, Scikit-learn.

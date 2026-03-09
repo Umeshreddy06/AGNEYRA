@@ -1,0 +1,9 @@
+Project Title: Machine Learning Classification Web App
+Objective:
+To build a simple web application that predicts customer churn using a trained machine learning model.
+Method:
+A Decision Tree model was trained using customer data. The model was integrated into a web application built using Streamlit. The app accepts user input and predicts whether the customer will churn.
+Tools Used:
+Python, Streamlit, Scikit-learn.
+Result:
+The web application successfully predicts customer churn based on input features

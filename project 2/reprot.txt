@@ -1,0 +1,17 @@
+Project Title: Spam Email Classifier
+Objective:
+The objective of this project is to classify emails as spam or not spam using machine learning classification algorithms.
+Dataset:
+A small dataset containing email text messages labeled as spam or ham (not spam) was used.
+Methodology:
+Loaded dataset using Pandas
+Converted text data into numerical format using CountVectorizer
+Split dataset into training and testing sets
+Trained two models:
+Logistic Regression
+K-Nearest Neighbors (KNN)
+Evaluated models using accuracy score and confusion matrix.
+Result:
+Both models were able to classify emails as spam or not spam. Logistic Regression showed reliable performance.
+Tools Used:
+Python, Pandas, Scikit-learn, Matplotlib, Seaborn.
